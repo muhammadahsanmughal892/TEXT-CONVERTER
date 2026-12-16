@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 840px;
+  margin: 25px auto;
+  padding: 0 0 35px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 3px 15px #cccccc;
+}
+
+.container h1 {
+  background-color: #65b9df;
+  color: #244c7a;
+  text-align: center;
+  font-size: 42px;
+  padding: 25px;
+  border-radius: 15px 15px 0 0;
+}
+
+input {
+  display: block;
+  width: 90%;
+  margin: 40px auto 30px;
+  padding: 17px 22px;
+  font-size: 28px;
+  border: 2px solid #a9c5d2;
+  border-radius: 12px;
+}
+
+button {
+  background-color: #32a9db;
+  color: white;
+  border: none;
+  padding: 20px 40px;
+  margin: 0 12px 40px;
+  border-radius: 14px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #168fc4;
+}
+
+.container div {
+  text-align: center;
+}
+
+.container div h1 {
+  background: none;
+  color: #526b88;
+  text-align: left;
+  font-size: 28px;
+  padding: 0;
+  margin: 0 5% 15px;
+}
+
+.container p {
+  width: 90%;
+  margin: auto;
+  padding: 25px 30px;
+  background-color: #e5f1f5;
+  color: #526b88;
+  font-size: 32px;
+  font-weight: bold;
+  border-radius: 12px;
+  min-height: 85px;
+}
+
+@media (max-width: 900px) {
+  .container {
+    width: 95%;
+  }
+
+  button {
+    padding: 15px 20px;
+    font-size: 17px;
+  }
+}
